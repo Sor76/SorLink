@@ -1,7 +1,7 @@
 const SITE_CONFIG = {
   profile: {
     name: "Navamin Sorsen",
-    handle: "https://www.instagram.com/sousuisan._/",
+    handle: "@sousuisan._",
     bio: "DIY Sim Racing • Electronics • Computer Engineering",
     avatar: "https://yt3.googleusercontent.com/hkUq0lOiuNI9vz026wbrzKyhDjux_Dl5gu6FxSDfZu9rzIqNue_Btm-MVpHiOb88afG3IDzk=s160-c-k-c0x00ffffff-no-rj",
   },
