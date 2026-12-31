@@ -3,17 +3,16 @@ const SITE_CONFIG = {
     name: "Navamin Sorsen",
     handle: "@your_ig_handle",
     bio: "DIY Sim Racing • Electronics • Computer Engineering",
-    // ใส่ URL รูปโปรไฟล์ หรือวางไฟล์ avatar.jpg ไว้ในโฟลเดอร์เดียวกันแล้วใช้ "./avatar.jpg"
-    avatar: "https://github.com/DLG76.png",
+    avatar: "https://yt3.googleusercontent.com/hkUq0lOiuNI9vz026wbrzKyhDjux_Dl5gu6FxSDfZu9rzIqNue_Btm-MVpHiOb88afG3IDzk=s160-c-k-c0x00ffffff-no-rj",
   },
 
   // ไอคอนโซเชียลด้านบน (ลบอันที่ไม่ใช้ออกได้)
   socials: [
     { name: "GitHub", url: "https://github.com/DLG76", icon: "github" },
-    { name: "YouTube", url: "https://youtube.com/@yourchannel", icon: "youtube" },
-    { name: "Instagram", url: "https://instagram.com/your_ig_handle", icon: "instagram" },
-    { name: "TikTok", url: "https://tiktok.com/@your_tiktok_handle", icon: "tiktok" },
-    { name: "Discord", url: "https://discord.gg/your_invite_code", icon: "discord" },
+    { name: "YouTube", url: "https://www.youtube.com/@sorinvent", icon: "youtube" },
+    { name: "Instagram", url: "https://www.youtube.com/@sorinvent", icon: "instagram" },
+    { name: "TikTok", url: "https://www.tiktok.com/@sousuisan._", icon: "tiktok" },
+    { name: "Discord", url: "https://discord.gg/myqgNVy6E8", icon: "discord" },
   ],
 
   // รายการปุ่มลิงก์หลัก (เพิ่ม/ลบ/สลับลำดับได้ตรงนี้เลย)
@@ -34,13 +33,13 @@ const SITE_CONFIG = {
     {
       title: "Link เว็บไซต์ รวมทุกขั้นตอนการทำพวงมาลัย Sim racing เเบบละเอียด",
       subtitle: "สอนทุกขั้นตอนเเบบละเอียด",
-      url: "https://www.instagram.com/futuresorr/",
+      url: "https://sor76.github.io/Arduino-FFB-wheel/",
       icon: "link",
     },
     {
       title: "Discord สำหรับสอบถามปัญหา เเละโชว์ผลงาน",
       subtitle: "เข้ามาได้ทุกคนเลยครับ",
-      url: "https://www.tiktok.com/@sousuisan._",
+      url: "https://discord.gg/myqgNVy6E8",
       icon: "discord",
     },
   ],
