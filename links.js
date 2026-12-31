@@ -8,9 +8,9 @@ const SITE_CONFIG = {
 
   // ไอคอนโซเชียลด้านบน (ลบอันที่ไม่ใช้ออกได้)
   socials: [
-    { name: "GitHub", url: "https://github.com/DLG76", icon: "github" },
+    { name: "GitHub", url: "https://github.com/Sor76", icon: "github" },
     { name: "YouTube", url: "https://www.youtube.com/@sorinvent", icon: "youtube" },
-    { name: "Instagram", url: "https://www.youtube.com/@sorinvent", icon: "instagram" },
+    { name: "Instagram", url: "https://www.instagram.com/futuresorr/", icon: "instagram" },
     { name: "TikTok", url: "https://www.tiktok.com/@sousuisan._", icon: "tiktok" },
     { name: "Discord", url: "https://discord.gg/myqgNVy6E8", icon: "discord" },
   ],
@@ -26,8 +26,8 @@ const SITE_CONFIG = {
     },
     {
       title: "GitHub: โปรเจกต์สอนทำพวงมาลัย Sim racing ",
-      subtitle: "github.com/DLG76",
-      url: "https://github.com/Sor76",
+      subtitle: "",
+      url: "https://github.com/Sor76/Arduino-FFB-wheel",
       icon: "github",
     },
     {
